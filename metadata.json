@@ -1,0 +1,6 @@
+{
+  "name": "Chess",
+  "description": "A clean, modern single-screen chess game with intuitive move highlights, valid move guidance, and game state management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
